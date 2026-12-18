@@ -86,7 +86,7 @@
   {
     "id": "alpine",
     "name": "Alpine Linux",
-    "version": "3.24.3",
+    "version": "3.25.1",
     "license": "Multiple licenses",
     "file": "alpine.html",
     "packageCount": 32
